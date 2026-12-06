@@ -43,6 +43,17 @@
     - wolfmermelstein@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: gpt-cli
+  visiblename: gpt-cli
+  version: 0.4.3
+  origversion: null
+  status: newest
+  summary: Command-line interface for ChatGPT, Claude and Bard
+  maintainers:
+    - wolfmermelstein@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: gpt-cli
   visiblename: gpt-cli
