@@ -65,3 +65,15 @@
     - wolfmermelstein@gmail.com
   licenses:
     - MIT
+- repo: vaur
+  srcname: gpt-cli
+  binname: gpt-cli
+  visiblename: gpt-cli
+  version: 0.0.20
+  origversion: 0.0.20-8
+  status: outdated
+  summary: Run linux commands with natural language. Eg 'show my graphic card' instead 'lspci | grep VGA'
+  maintainers:
+    - gustawdaniel@aur
+  licenses:
+    - MIT
